@@ -21,4 +21,4 @@ for name, df in sheets.items():
         df = df.dropna(subset=['Регион'])
         df = df.groupby('Регион', sort=False).first()
         df.columns = pd.DatetimeIndex([MonthsMapping().to_date(c) for c in df.columns])
-        df.to_csv(f"{SAVE_PATH}/{name}.csv", index=True, header=True, encoding='utf-8')
+        df.to_csv(f"{SAVE_PATH}/{name.lower()}.csv", index=True, header=True, encoding='utf-8')

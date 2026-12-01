@@ -1,4 +1,2 @@
-*.png
-*.csv
-*.xlsx
+__pycache__/
 .env
